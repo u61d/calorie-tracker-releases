@@ -1,0 +1,13 @@
+{
+  "versionCode": 13,
+  "versionName": "2.2",
+  "url": "https://github.com/u61d/calorie-tracker-releases/releases/download/v2.2/calories-2.2.apk",
+  "size": 25954885,
+  "sha256": "a8a5b7411c326770c9216dd082c31e8e01e561f3d6630dfee4f97a7d489bc4ec",
+  "minSdk": 26,
+  "notes": [
+    "Today is shorter: your meals, including Snacks, are right below the calories",
+    "Water, fasting and activity moved below the meals",
+    "New versions now install from inside the app"
+  ]
+}
