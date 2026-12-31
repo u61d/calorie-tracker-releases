@@ -1,13 +1,12 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
-  "url": "https://github.com/u61d/calorie-tracker-releases/releases/download/v2.3/calories-2.3.apk",
-  "size": 25986561,
-  "sha256": "2a354376ef499bd5d544e3b7e48849afa6943a408cfa787675244d5ae801bd63",
+  "versionCode": 15,
+  "versionName": "2.4",
+  "url": "https://github.com/u61d/calorie-tracker-releases/releases/download/v2.4/calories-2.4.apk",
+  "size": 26048061,
+  "sha256": "e2cae0113f115978f35a27380a902a9d78bddfcd6944f450d2eb184a0cb6c731",
   "minSdk": 26,
   "notes": [
-    "What can I eat? Ideas that fit what's left of your day",
-    "Photograph a menu and see which dishes fit",
-    "Photograph your fridge and get recipes"
+    "Badges for streaks, goals, weight and more",
+    "Your week as a story, every Sunday, with a card to share"
   ]
 }
